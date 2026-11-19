@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f3a"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#0099cc"/>
+    </linearGradient>
+    <linearGradient id="greenBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#27ae60"/>
+      <stop offset="100%" stop-color="#229954"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- grid sutil -->
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <line x1="0" y1="157" x2="1200" y2="157"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="472" x2="1200" y2="472"/>
+  </g>
+
+  <!-- kicker -->
+  <text x="80" y="72" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#00d4ff" letter-spacing="3">IA PRETA · DADO SENSÍVEL · LGPD</text>
+
+  <!-- título -->
+  <text x="80" y="130" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">Quando o dado racial vira dado sensível,</text>
+  <text x="80" y="180" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#9fb3c8">o único desenho de IA que fecha é o local</text>
+
+  <!-- número hero: demografia -->
+  <g>
+    <rect x="80" y="230" width="500" height="330" rx="14" fill="url(#card)" stroke="#00d4ff" stroke-opacity="0.35"/>
+    <text x="110" y="290" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#9fb3c8">O BRASIL QUE O CENSO 2022 CONTOU</text>
+    <text x="110" y="375" font-family="Helvetica, Arial, sans-serif" font-size="96" font-weight="bold" fill="#00d4ff">55,5%</text>
+    <text x="110" y="430" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#9fb3c8">da população é preta ou parda</text>
+    <text x="110" y="470" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#9fb3c8">45,3% pardos · 10,2% pretos</text>
+    <text x="110" y="510" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#9fb3c8">Origem racial = dado sensível (LGPD art. 5º, II)</text>
+  </g>
+
+  <!-- número hero: casos documentados -->
+  <g>
+    <rect x="620" y="230" width="500" height="330" rx="14" fill="url(#card)" stroke="#e74c3c" stroke-opacity="0.35"/>
+    <text x="650" y="290" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#9fb3c8">O QUE A MEDICINA JÁ DOCUMENTOU</text>
+    <text x="650" y="352" font-family="Helvetica, Arial, sans-serif" font-size="56" font-weight="bold" fill="#e74c3c">11,7% × 3,6%</text>
+    <text x="650" y="392" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#9fb3c8">hipoxemia oculta em oxímetro: negros × brancos</text>
+    <text x="650" y="446" font-family="Helvetica, Arial, sans-serif" font-size="34" font-weight="bold" fill="#e74c3c">+21%</text>
+    <text x="650" y="482" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#9fb3c8">eGFR inflava função renal de pacientes negros</text>
+    <text x="650" y="526" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#9fb3c8">Viés do sensor se ampliou no cuidado a jusante (PNAS 2026)</text>
+  </g>
+
+  <!-- rodapé: desenho que fecha -->
+  <g>
+    <rect x="80" y="584" width="300" height="4" rx="2" fill="url(#accentBar)"/>
+    <text x="80" y="618" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#27ae60">✓ Inferência local · auditoria de viés · revisão humana</text>
+    <text x="1050" y="618" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#5a7089" text-anchor="end">baxijen.com.br/blog</text>
+  </g>
+</svg>
