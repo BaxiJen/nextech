@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f3a"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#0099cc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <line x1="0" y1="157" x2="1200" y2="157"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="472" x2="1200" y2="472"/>
+  </g>
+
+  <!-- kicker -->
+  <text x="70" y="92" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#00d4ff" letter-spacing="4">AGENTES DE IA EM PRODUÇÃO</text>
+
+  <!-- título -->
+  <text x="70" y="160" font-family="Helvetica, Arial, sans-serif" font-size="46" font-weight="bold" fill="#ffffff">Agentes que auditam agentes:</text>
+  <text x="70" y="215" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#c9d6e3">o verificador é o componente mais caro</text>
+  <text x="70" y="260" font-family="Helvetica, Arial, sans-serif" font-size="34" fill="#c9d6e3">e menos confiável da sua pilha de IA</text>
+
+  <!-- fluxo: agente -> verificador -> gate -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <!-- caixa agente -->
+    <rect x="70" y="330" width="250" height="110" rx="12" fill="url(#card)" stroke="#00d4ff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="195" y="375" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">Agente produtor</text>
+    <text x="195" y="405" text-anchor="middle" font-size="16" fill="#8fa3b8">gera a resposta</text>
+
+    <!-- seta 1 -->
+    <line x1="320" y1="385" x2="400" y2="385" stroke="#00d4ff" stroke-width="2.5"/>
+    <polygon points="400,385 388,378 388,392" fill="#00d4ff"/>
+
+    <!-- caixa verificador -->
+    <rect x="410" y="330" width="280" height="110" rx="12" fill="url(#card)" stroke="#e67e22" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="550" y="368" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">Verificador (juiz)</text>
+    <text x="550" y="396" text-anchor="middle" font-size="15" fill="#8fa3b8">modelo menor + rubrica</text>
+    <text x="550" y="418" text-anchor="middle" font-size="15" fill="#8fa3b8">contexto: só o passo</text>
+
+    <!-- seta 2 -->
+    <line x1="690" y1="385" x2="770" y2="385" stroke="#00d4ff" stroke-width="2.5"/>
+    <polygon points="770,385 758,378 758,392" fill="#00d4ff"/>
+
+    <!-- gate -->
+    <rect x="780" y="330" width="180" height="110" rx="12" fill="url(#card)" stroke="#27ae60" stroke-opacity="0.7" stroke-width="1.5"/>
+    <text x="870" y="375" text-anchor="middle" font-size="22" font-weight="bold" fill="#ffffff">Gate</text>
+    <text x="870" y="405" text-anchor="middle" font-size="16" fill="#8fa3b8">bloqueia ou passa</text>
+
+    <!-- label proveniência -->
+    <path d="M 550 330 L 550 300 L 950 300 L 950 330" fill="none" stroke="#e67e22" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="750" y="292" text-anchor="middle" font-size="15" fill="#e67e22">trace nativo como fonte de verdade</text>
+  </g>
+
+  <!-- cards de números -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="70" y="490" width="320" height="100" rx="12" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="230" y="528" text-anchor="middle" font-size="30" font-weight="bold" fill="#00d4ff">85% → 66%</text>
+    <text x="230" y="560" text-anchor="middle" font-size="15" fill="#8fa3b8">concordância do juiz com humanos</text>
+    <text x="230" y="580" text-anchor="middle" font-size="13" fill="#6b7f94">muda só o jeito de contar os votos</text>
+
+    <rect x="440" y="490" width="320" height="100" rx="12" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="600" y="528" text-anchor="middle" font-size="30" font-weight="bold" fill="#e67e22">31%</text>
+    <text x="600" y="560" text-anchor="middle" font-size="15" fill="#8fa3b8">dos vereditos corretos não sobrevivem</text>
+    <text x="600" y="580" text-anchor="middle" font-size="13" fill="#6b7f94">quando a trajetória muda de representação</text>
+
+    <rect x="810" y="490" width="320" height="100" rx="12" fill="url(#card)" stroke="#ffffff" stroke-opacity="0.15"/>
+    <text x="970" y="528" text-anchor="middle" font-size="30" font-weight="bold" fill="#27ae60">31,5%</text>
+    <text x="970" y="560" text-anchor="middle" font-size="15" fill="#8fa3b8">de menos viés de autopreferência</text>
+    <text x="970" y="580" text-anchor="middle" font-size="13" fill="#6b7f94">com rubrica estruturada multidimensional</text>
+  </g>
+
+  <!-- marca -->
+  <text x="1130" y="610" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="bold" fill="#00d4ff">BaXiJen</text>
+  <text x="70" y="610" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6b7f94">baxijen.com.br/blog</text>
+</svg>
