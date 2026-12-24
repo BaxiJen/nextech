@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="100%" stop-color="#0d1f3a"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00d4ff"/>
+      <stop offset="100%" stop-color="#0099cc"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <line x1="0" y1="157" x2="1200" y2="157"/>
+    <line x1="0" y1="315" x2="1200" y2="315"/>
+    <line x1="0" y1="472" x2="1200" y2="472"/>
+  </g>
+
+  <!-- kicker -->
+  <text x="70" y="92" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#00d4ff" letter-spacing="4">AGENTES DE IA EM PRODUÇÃO</text>
+
+  <!-- título -->
+  <text x="70" y="160" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="bold" fill="#ffffff">Agentes que executam código:</text>
+  <text x="70" y="212" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#c9d6e3">por que o sandbox é a fronteira</text>
+  <text x="70" y="255" font-family="Helvetica, Arial, sans-serif" font-size="32" fill="#c9d6e3">que separa demo de produção</text>
+
+  <!-- caminho direto (demo): riscado -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="70" y="330" width="230" height="105" rx="12" fill="url(#card)" stroke="#8fa3b8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="185" y="375" text-anchor="middle" font-size="21" font-weight="bold" fill="#ffffff">Agente</text>
+    <text x="185" y="404" text-anchor="middle" font-size="15" fill="#8fa3b8">gera o código</text>
+
+    <line x1="300" y1="382" x2="380" y2="382" stroke="#e74c3c" stroke-width="2" stroke-dasharray="7 6"/>
+    <polygon points="380,382 368,375 368,389" fill="#e74c3c"/>
+    <text x="340" y="362" text-anchor="middle" font-size="14" fill="#e74c3c">código não confiável</text>
+
+    <rect x="390" y="330" width="230" height="105" rx="12" fill="none" stroke="#e74c3c" stroke-opacity="0.8" stroke-width="1.5"/>
+    <text x="505" y="375" text-anchor="middle" font-size="21" font-weight="bold" fill="#e74c3c">Sem sandbox</text>
+    <text x="505" y="404" text-anchor="middle" font-size="15" fill="#e74c3c">produção exposta</text>
+
+    <!-- X sobre o caminho demo -->
+    <line x1="395" y1="335" x2="615" y2="430" stroke="#e74c3c" stroke-width="3"/>
+    <line x1="615" y1="335" x2="395" y2="430" stroke="#e74c3c" stroke-width="3"/>
+  </g>
+
+  <!-- caminho seguro: sandbox -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <rect x="700" y="315" width="430" height="135" rx="16" fill="none" stroke="#00d4ff" stroke-opacity="0.85" stroke-width="2.5" stroke-dasharray="14 8"/>
+    <text x="915" y="305" text-anchor="middle" font-size="17" font-weight="bold" fill="#00d4ff" letter-spacing="3">SANDBOX · MICROVM POR SESSÃO</text>
+
+    <rect x="725" y="338" width="115" height="88" rx="10" fill="url(#card)" stroke="#00d4ff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="782" y="378" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Código</text>
+    <text x="782" y="402" text-anchor="middle" font-size="14" fill="#8fa3b8">isolado</text>
+
+    <line x1="845" y1="382" x2="900" y2="382" stroke="#00d4ff" stroke-width="2.5"/>
+    <polygon points="900,382 888,375 888,389" fill="#00d4ff"/>
+
+    <rect x="905" y="338" width="105" height="88" rx="10" fill="url(#card)" stroke="#00d4ff" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="957" y="372" text-anchor="middle" font-size="17" font-weight="bold" fill="#ffffff">Egress</text>
+    <text x="957" y="393" text-anchor="middle" font-size="14" fill="#8fa3b8">allowlist</text>
+    <text x="957" y="411" text-anchor="middle" font-size="14" fill="#8fa3b8">auditável</text>
+
+    <line x1="1015" y1="382" x2="1065" y2="382" stroke="#00d4ff" stroke-width="2.5"/>
+    <polygon points="1065,382 1053,375 1053,389" fill="#00d4ff"/>
+
+    <text x="1108" y="372" text-anchor="middle" font-size="26" fill="#2ecc71">✓</text>
+    <text x="1108" y="400" text-anchor="middle" font-size="14" fill="#8fa3b8">produção</text>
+  </g>
+
+  <!-- métricas -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <line x1="70" y1="505" x2="1130" y2="505" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="70" y="560" font-size="24" font-weight="bold" fill="#00d4ff">+20 pp</text>
+    <text x="70" y="585" font-size="14" fill="#8fa3b8">de acerto com CodeAct (ICML 2024)</text>
+
+    <text x="370" y="560" font-size="24" font-weight="bold" fill="#00d4ff">125 ms</text>
+    <text x="370" y="585" font-size="14" fill="#8fa3b8">para subir a microVM isolada (Firecracker)</text>
+
+    <text x="700" y="560" font-size="24" font-weight="bold" fill="#e74c3c">Docker ≠ sandbox</text>
+    <text x="700" y="585" font-size="14" fill="#8fa3b8">modelos frontier escapam de containers mal configurados</text>
+  </g>
+</svg>
