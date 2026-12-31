@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1628"/>
+      <stop offset="1" stop-color="#0f2440"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d18f"/>
+      <stop offset="1" stop-color="#00b4d8"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00d18f" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00d18f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00b4d8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#00b4d8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="teacherFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00d18f"/>
+      <stop offset="1" stop-color="#00b4d8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- grid sutil -->
+  <g stroke="#1d3a5f" stroke-width="1" opacity="0.35">
+    <path d="M 0 105 H 1200 M 0 210 H 1200 M 0 315 H 1200 M 0 420 H 1200 M 0 525 H 1200"/>
+    <path d="M 150 0 V 630 M 300 0 V 630 M 450 0 V 630 M 600 0 V 630 M 750 0 V 630 M 900 0 V 630 M 1050 0 V 630"/>
+  </g>
+
+  <circle cx="180" cy="500" r="220" fill="url(#glowA)"/>
+  <circle cx="1030" cy="140" r="240" fill="url(#glowB)"/>
+
+  <!-- cabeçalho marca -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="80" y="72" font-size="26" font-weight="700" fill="#00d18f" letter-spacing="4">BAXIJEN</text>
+    <text x="1120" y="72" font-size="18" fill="#7a93b5" text-anchor="end" letter-spacing="2">BLOG</text>
+  </g>
+
+  <!-- título -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="80" y="165" font-size="46" font-weight="800" fill="#ffffff">Distilação de modelos</text>
+    <text x="80" y="215" font-size="26" font-weight="400" fill="#9fb8d8">Do modelo frontier ao SLM que roda na sua GPU</text>
+  </g>
+
+  <!-- professor -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <circle cx="280" cy="390" r="105" fill="none" stroke="url(#accent)" stroke-width="4"/>
+    <circle cx="280" cy="390" r="88" fill="url(#teacherFill)" opacity="0.12"/>
+    <circle cx="280" cy="390" r="70" fill="none" stroke="#00d18f" stroke-width="1.5" opacity="0.5"/>
+    <text x="280" y="378" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">FRONTIER</text>
+    <text x="280" y="404" font-size="15" fill="#9fb8d8" text-anchor="middle">professor</text>
+  </g>
+
+  <!-- dataset de destilação -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <path d="M 388 390 H 560" stroke="url(#accent)" stroke-width="3" stroke-dasharray="10 6"/>
+    <polygon points="560,390 546,383 546,397" fill="#00d18f"/>
+    <rect x="400" y="330" width="150" height="40" rx="8" fill="#12294a" stroke="#1d3a5f"/>
+    <text x="475" y="355" font-size="14" fill="#cfe3ff" text-anchor="middle">800k exemplos</text>
+    <text x="475" y="420" font-size="13" fill="#7a93b5" text-anchor="middle">SFT + LoRA</text>
+  </g>
+
+  <!-- estudante -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <circle cx="700" cy="390" r="58" fill="#12294a" stroke="url(#accent)" stroke-width="4"/>
+    <text x="700" y="384" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">SLM 8B</text>
+    <text x="700" y="406" font-size="13" fill="#9fb8d8" text-anchor="middle">estudante</text>
+  </g>
+
+  <!-- seta para on-prem -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <path d="M 762 390 H 880" stroke="#00d18f" stroke-width="3"/>
+    <polygon points="880,390 866,383 866,397" fill="#00d18f"/>
+    <rect x="890" y="340" width="230" height="100" rx="12" fill="#12294a" stroke="#00d18f" stroke-width="2"/>
+    <text x="1005" y="378" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">ON-PREMISE</text>
+    <text x="1005" y="402" font-size="13" fill="#9fb8d8" text-anchor="middle">sua GPU, seu dado,</text>
+    <text x="1005" y="421" font-size="13" fill="#9fb8d8" text-anchor="middle">sem fatura de token</text>
+  </g>
+
+  <!-- métricas -->
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="80" y="560" font-size="15" fill="#00d18f" font-weight="700">1.5B destilado 28.9 vs GPT-4o 9.3 (AIME 2024)</text>
+    <text x="80" y="585" font-size="15" fill="#7a93b5">aluno 0.913 de concordância vs professor 0.727 de autoconsistência</text>
+  </g>
+</svg>
